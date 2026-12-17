@@ -1,6 +1,6 @@
 # Henrique Jean Köhler
 
-Olá! Sou estudante da 3ª Série do Ensino Médio no SESI SENAI de Referência. Atualmente em Joinville, SC. Cursando Desenvolvimento de Sistemas e tenho grande interesse no desenvolvimento Front-End e Back-End, Lógica de Programação e Designer Gráfico.
+Olá! Atualmente estou fazendo faculdade de ADS no SENAI NORTE. Atualmente em Joinville, SC. Cursando Análise e Desenvolvimento de Sistemas e tenho grande interesse no desenvolvimento Front-End e Back-End, Lógica de Programação e Designer Gráfico.
 
 > "Sem disciplina, o talento não serve pra nada."
 
