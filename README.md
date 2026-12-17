@@ -1,6 +1,6 @@
 # Henrique Jean Köhler
 
-Olá! Atualmente estou fazendo faculdade de ADS no SENAI NORTE. Atualmente em Joinville, SC. Cursando Análise e Desenvolvimento de Sistemas e tenho grande interesse no desenvolvimento Front-End e Back-End, Lógica de Programação e Designer Gráfico.
+Olá! No momento, estou fazendo faculdade de ADS no SENAI NORTE. Em Joinville, SC. Cursando Análise e Desenvolvimento de Sistemas e tenho grande interesse no desenvolvimento Front-End e Back-End, Lógica de Programação e Designer Gráfico.
 
 > "Sem disciplina, o talento não serve pra nada."
 
